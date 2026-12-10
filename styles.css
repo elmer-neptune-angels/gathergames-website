@@ -475,6 +475,15 @@ section { padding: clamp(3.5rem, 7vw, 5.5rem) 0; }
 .foot { display: flex; justify-content: space-between; gap: 1rem; flex-wrap: wrap; }
 .site-footer a { color: var(--ink-soft); }
 
+/* ---- inner pages (support/) ---- */
+/* The wordmark is a home link there; keep it looking like the wordmark, not a nav link. */
+.nav a.mark { color: var(--ink); font-size: 1.05rem; }
+.nav-links a[aria-current="page"] { color: var(--ink); }
+.contact-link { margin-top: 0; }
+.answers { grid-template-columns: repeat(auto-fit, minmax(min(100%, 420px), 1fr)); }
+.answers .card p + p { margin-top: 0.6rem; }
+.answers .card b { color: var(--ink); font-weight: 620; }
+
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { transition: none !important; animation: none !important; }
 }
