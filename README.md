@@ -25,10 +25,21 @@ design system so the site and the app read as one product. Everything below is i
 A dark theme is derived from the same tokens (the app itself is light-only). No build step, no
 external fonts or CDNs, so the page renders identically offline.
 
+**Support and privacy** (the App Store Connect Support and Privacy Policy URLs):
+
+- `/support` is `support/index.html`, on the same stylesheet: contact, restoring a purchase,
+  managing a subscription, deleting your data. The in-app paths it names (You › Membership ›
+  Restore purchases, You › Membership › Plan › Manage subscription, You › Account › Delete
+  account & server data) are the app's own labels; change them here when the app changes them.
+- `/privacy` is a permanent redirect in `vercel.json` to the full policy at
+  `https://gather-smoky.vercel.app/legal/privacy`, which names `elmer@neptuneangels.com` for
+  deletion requests (the Support page's no-account deletion link uses the same address).
+
 **Still open before launch:**
 
-1. **App Store link** — search `index.html` for `AT LAUNCH`. The button's `href="#notify"` becomes
-   the real App Store URL and the "In testing" / "Coming soon" pills come out. Apple's marketing
+1. **App Store link** — search `index.html` and `support/index.html` for `AT LAUNCH`. The button's
+   `href="#notify"` becomes the real App Store URL and the "In testing" / "Coming soon" pills (and
+   the header's "Coming soon" label on both pages) come out. Apple's marketing
    guidelines ask for their supplied badge artwork on live pages; swap the custom button for it then.
 2. **Leaderboard rows are illustrative.** Names, avatars and times in the hero board are made up.
    Replace with real standings, or a static "example board" caption, before this is a live claim.
